@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:image" content="thumb.png"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Founding donors · The Conscious Giving</title>
+<style>/* VOICE   candid, morally sharp, practical; few hues, hard edges
+   IDEA    a ledger of receipts: every gift is a printed record, priced by honesty
+   PICTURE three fanned receipts, one stamped NOT AN APOLOGY, one redacted
+   COLOUR+TYPE almond paper, ink #0f0b0b, stamp red #7b1e2e; Archivo 800 + Inter
+   LAYOUT  ink hero with receipts, paper and stone bands, cards on a 3-column grid */
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap");
+
+.rap{--paper:light-dark(#faf4ec,#171212);--stone:light-dark(#efdecd,#211919);--ink:light-dark(#140f0f,#f3e9dd);--mute:light-dark(#5c4f4a,#b8a99c);--line:light-dark(#dcc8b3,#3a2e2c);--red:light-dark(#7b1e2e,#e3a3ad);--night:#0f0b0b;
+  color-scheme:light;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.rap *{box-sizing:border-box;min-width:0}
+.rap h1,.rap h2,.rap h3{font-family:Archivo,Inter,system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;color:inherit;margin:0 0 .5em}
+.rap h1{font-size:clamp(38px,5.6vw,64px)}
+.rap h2{font-size:clamp(30px,3.8vw,46px)}
+.rap h3{font-size:22px;line-height:1.2;font-weight:700}
+.rap p{margin:0 0 1em;max-width:66ch}
+.rap a{color:inherit}
+.rap .rap-band{padding:clamp(48px,7vw,104px) max(5vw,18px);margin:0}
+.rap .rap-band>*{max-width:1180px;margin-inline:auto}
+.rap .rap-stone{background:var(--stone)}
+.rap .rap-ink{background:var(--night);color:#f3e9dd}
+.rap .rap-lede{font-size:clamp(18px,1.8vw,21px);color:var(--mute)}
+.rap .rap-ink .rap-lede{color:#cdbfb2}
+.rap .rap-kicker{font-weight:600;color:var(--red);margin-bottom:.6em}
+.rap .rap-ink .rap-kicker{color:#efdecd}
+
+/* top bar */
+.rap .rap-top{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;padding:18px max(5vw,18px);background:var(--night);color:#f3e9dd;margin:0;border-bottom:1px solid #2a2020}
+.rap .rap-top p{margin:0}
+.rap .rap-brand{font-family:Archivo,sans-serif;font-weight:800;font-size:18px}
+.rap .rap-nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
+.rap .rap-nav a{text-decoration:none;color:#d8cabd;padding:10px 0}
+.rap .rap-nav a:hover,.rap .rap-nav a:focus-visible{color:#fff;text-decoration:underline}
+
+/* hero */
+.rap .rap-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.rap .rap-hero>*{margin:0}
+.rap .rap-hero svg{display:block;width:100%;height:auto}
+.rap .rap-credit{font-size:14px;color:#a39488;margin-top:1.6em}
+
+/* buttons */
+.rap .wp-block-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.rap .wp-block-button__link{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:2px;font:600 16px/1.2 Inter,sans-serif;text-decoration:none;background:var(--red);color:#faf4ec;border:2px solid var(--red)}
+.rap .rap-ink .wp-block-button__link{background:#8f2235;border-color:#8f2235}
+.rap .is-style-ghost .wp-block-button__link,.rap .rap-ghost .wp-block-button__link{background:transparent;color:inherit;border-color:currentColor}
+.rap .wp-block-button__link:focus-visible{outline:3px solid #efdecd;outline-offset:3px}
+
+/* grids and cards */
+.rap .rap-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.rap .rap-g2{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px;align-items:stretch;margin-top:36px}
+.rap .rap-g3>*,.rap .rap-g2>*{margin:0}
+.rap .rap-card{background:var(--paper);border:1px solid var(--line);padding:28px}
+.rap .rap-stone .rap-card{border-color:transparent}
+.rap .rap-card>*:last-child{margin-bottom:0}
+.rap .rap-card p{color:var(--mute)}
+.rap .rap-vs{align-self:center;font-family:Archivo,sans-serif;font-weight:800;font-size:28px;color:var(--red);margin:0}
+.rap .rap-note{margin-top:28px;font-weight:500}
+
+/* pathways */
+.rap .rap-scale{display:flex;justify-content:space-between;gap:16px;margin:32px 0 0;padding-top:12px;border-top:3px solid var(--ink);font-weight:600;font-size:15px;max-width:none}
+.rap .rap-path{position:relative;background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--ink);padding:28px;display:flex;flex-direction:column}
+.rap .rap-path.rap-p2{border-top-color:var(--red)}
+.rap .rap-path.rap-p3{border-top-style:dashed}
+.rap .rap-path>*{margin-top:0}
+.rap .rap-tag{font-size:14px;font-weight:600;color:var(--mute);margin-bottom:.3em}
+.rap .rap-quote{font-family:Archivo,sans-serif;font-weight:700;font-size:19px;line-height:1.3;color:var(--ink);border-left:3px solid var(--red);padding-left:14px;margin:4px 0 20px}
+.rap .rap-facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rap .rap-facts li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.45}
+.rap .rap-facts strong{font-weight:600}
+
+/* tone */
+.rap .rap-pretend p{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(22px,2.6vw,30px);line-height:1.2;max-width:none;margin:0;padding:22px 0;border-bottom:1px solid #2e2424}
+.rap .rap-pretend p strong{color:#efdecd;font-weight:800}
+
+/* questions */
+.rap .wp-block-details{border-top:1px solid var(--line);padding:0;margin:0}
+.rap .wp-block-details:last-child{border-bottom:1px solid var(--line)}
+.rap .wp-block-details summary{cursor:pointer;font-family:Archivo,sans-serif;font-weight:700;font-size:20px;padding:20px 0;min-height:44px;list-style-position:outside}
+.rap .wp-block-details summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.rap .wp-block-details p{color:var(--mute);padding-bottom:12px}
+.rap .rap-qs{margin-top:28px}
+.rap .rap-qs>*{max-width:860px}
+.rap .wp-block-details summary{padding-left:4px}
+
+/* launch steps */
+.rap .rap-steps{counter-reset:s}
+.rap .rap-step{border-top:3px solid var(--ink);padding-top:20px}
+.rap .rap-step h3{font-size:28px}
+.rap .rap-step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--red)}
+.rap .rap-step p{color:var(--mute)}
+
+/* close */
+.rap .rap-close{text-align:center}
+.rap .rap-close h2{font-size:clamp(36px,5vw,60px)}
+.rap .rap-close h2 span{display:block;color:#efdecd}
+.rap .rap-close p{margin-inline:auto}
+.rap .rap-close .wp-block-buttons{justify-content:center}
+.rap .rap-foot{padding:22px max(5vw,18px);margin:0;background:var(--night);color:#a39488;font-size:14px;border-top:1px solid #2a2020}
+.rap .rap-foot p{max-width:1180px;margin:0 auto}
+
+@media (max-width:860px){
+  .rap .rap-hero,.rap .rap-g3{grid-template-columns:minmax(0,1fr)}
+  .rap .rap-g2{grid-template-columns:minmax(0,1fr)}
+  .rap .rap-vs{justify-self:center}
+  .rap .rap-hero figure,.rap .rap-hero .rap-pic{max-width:460px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .rap .rap-stamp{animation:rapstamp .7s cubic-bezier(.2,1.6,.4,1) .4s both;transform-origin:280px 220px}
+  @keyframes rapstamp{from{opacity:0;transform:scale(1.6) rotate(-14deg)}to{opacity:1;transform:none}}
+}
+
+html{background:var(--shotbg,#0f0b0b)}body{margin:0}
+.rap .rap-nav{gap:4px 18px;font-size:14px}
+.rap .rap-nav a.on{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.rap .rap-ph{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.rap .rap-ph h1{font-size:54px;max-width:900px}
+.rap .rap-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.rap .rap-g4>*{margin:0}
+.rap .rap-stat{background:var(--paper);border:1px solid var(--line);padding:24px}
+.rap .rap-stat b{display:block;font:800 40px/1 Archivo,sans-serif;margin-bottom:8px}
+.rap .rap-stat span{color:var(--mute);font-size:15px}
+.rap .rap-sample{font-size:14px;color:var(--mute);margin-top:14px}
+.rap .rap-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px}
+.rap .rap-flow>div{border-top:3px solid var(--ink);padding-top:16px}
+.rap .rap-flow h3{font-size:19px}.rap .rap-flow p{font-size:15px;color:var(--mute)}
+.rap .rap-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 20px;background:var(--paper);border:1px solid var(--line);padding:32px;margin-top:32px;max-width:900px}
+.rap .rap-form label{display:block;font-weight:600;font-size:15px}
+.rap .rap-form .full{grid-column:1/-1}
+.rap .rap-in{display:block;margin-top:6px;border:1px solid #b9a48f;background:#fffaf3;height:48px;padding:12px;color:#8a8f95;font-size:16px}
+.rap .rap-in.tall{height:110px}
+.rap .rap-radio{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.rap .rap-radio span{border:1px solid #b9a48f;padding:10px 14px;font-size:15px}
+.rap .rap-radio span.on{border:2px solid var(--red);font-weight:600}
+.rap .rap-entry{background:var(--paper);border:1px solid var(--line);padding:26px;margin-top:20px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+.rap .rap-entry h3{margin-bottom:.3em}
+.rap .rap-meta{font-size:14px;color:var(--mute);margin-bottom:10px}
+.rap .rap-meter{height:12px;background:var(--stone);margin:8px 0 6px}.rap .rap-meter i{display:block;height:100%;background:var(--red)}
+.rap .rap-resp{font-size:15px;border-left:3px solid var(--line);padding-left:12px;color:var(--mute)}
+.rap .rap-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.rap .rap-split>*{margin:0}
+.rap .rap-check{list-style:none;padding:0;margin:0}
+.rap .rap-check li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative}
+.rap .rap-check li::before{content:"";position:absolute;left:0;top:16px;width:18px;height:18px;border:2px solid var(--red)}
+.rap .rap-qa h3{font-size:20px;margin:0;padding:20px 0 8px;border-top:1px solid var(--line)}
+.rap .rap-qa p{color:var(--mute)}
+.rap .rap-x{color:var(--red);font-weight:700}
+.rap .rap-nav{max-width:none;justify-content:flex-end}
+.rap .rap-logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#f3e9dd}
+.rap .rap-mark{width:34px;height:40px;flex:none}
+.rap .rap-logo span{font:800 20px/1 Archivo,sans-serif;letter-spacing:-.01em}
+.rap .rap-logo small{display:block;font:600 12px/1.2 Inter,sans-serif;color:#cdbfb2;letter-spacing:0;margin-bottom:2px}
+.rap .rap-hist{background:var(--paper);border:1px solid var(--line);padding:24px;margin-top:8px}
+@media(max-width:860px){.rap .rap-g4{grid-template-columns:repeat(2,minmax(0,1fr))}.rap .rap-flow{grid-template-columns:minmax(0,1fr)}.rap .rap-split,.rap .rap-entry{grid-template-columns:minmax(0,1fr);gap:20px}.rap .rap-ph h1{font-size:38px}.rap .rap-g2{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:600px){.rap .rap-form{grid-template-columns:minmax(0,1fr);padding:20px}.rap .rap-g4{grid-template-columns:minmax(0,1fr)}.rap .rap-nav{gap:0 14px}}
+</style></head><body><div class="rap">
+<header class="rap-top"><a class="rap-logo" href="index.html"><svg class="rap-mark" viewBox="0 0 44 52" aria-hidden="true"><path d="M0 0H44V46L40 50L36 46L32 50L28 46L24 50L20 46L16 50L12 46L8 50L4 46L0 50Z" fill="#7b1e2e"/><path d="M5 23.5Q22 7 39 23.5Q22 40 5 23.5Z" fill="#efdecd"/><circle cx="22" cy="23.5" r="7" fill="#7b1e2e"/><circle cx="24.5" cy="21" r="2.2" fill="#efdecd"/></svg><span><small>The</small>Conscious Giving</span></a><p class="rap-nav"><a class="" href="index.html">Home</a><a class="" href="how-it-works.html">How it works</a><a class="" href="donors.html">For donors</a><a class="" href="ngos.html">For NGOs</a><a class="" href="ledger.html">Public ledger</a><a class="" href="governance.html">Governance</a><a class="" href="faq.html">FAQ</a><a class="" href="about.html">About</a><a class="on" href="founding-donors.html" aria-current="page">Founding donors</a></p></header>
+<section class="rap-band rap-ph rap-ink"><div><p class="rap-kicker">Founding donors</p><h1>The first confessions set the tone</h1><p class="rap-lede">We are inviting a handful of brave founding donors, individuals first, to prove the model before companies join. Investors and partners are welcome to get in touch too.</p><div class="wp-block-buttons"><div class="wp-block-button "><a class="wp-block-button__link" href="#contact-form">Talk to us in confidence</a></div></div></div></section><section class="rap-band rap-stone"><div><p class="rap-kicker">The launch</p><h2>Proven, not promised</h2><div class="rap-g3 rap-steps"><div class="rap-step"><h3>Recruit</h3><p>Invite a handful of brave founding donors, individuals first, who will confess publicly through Pathway 1.</p></div><div class="rap-step"><h3>Launch</h3><p>Go live with real, named admissions and the first NGO grants.</p></div><div class="rap-step"><h3>Scale</h3><p>Open Pathways 2 and 3 to companies once public trust and legal guardrails are in place.</p></div></div></div></section><section class="rap-band "><div><p class="rap-kicker">Contact</p><h2>Get in touch</h2><div class="rap-form" id="contact-form"><label>Name<span class="rap-in">Name</span></label><label>Email<span class="rap-in">you@example.com</span></label><label class="full">I am<span class="rap-radio"><span class="on">A potential founding donor</span><span>A non-profit</span><span>An investor</span><span>Press</span><span>Something else</span></span></label><label class="full">Message<span class="rap-in tall">Tell us a little. Nothing is published without your consent.</span></label><div class="full wp-block-buttons" style="margin-top:4px"><div class="wp-block-button "><a class="wp-block-button__link" href="#">Send in confidence</a></div></div></div></div></section>
+<footer class="rap-foot"><p>The Conscious Giving · theconsciousgiving.com · A concept by Jurgita. This is a concept site: forms do not send, and ledger entries are samples.</p></footer>
+</div></body></html>
